@@ -4,6 +4,9 @@ if __name__ == "__main__":
     print("STARTING __main__!")
     print("Examples of data types")
 
+    # Declare a constant
+    CONSTANT_A = 10
+
     # Integer numbers
     int_number_01 = 10
 
