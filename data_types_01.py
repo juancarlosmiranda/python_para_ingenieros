@@ -34,4 +34,7 @@ if __name__ == "__main__":
     string_01 = 'my string with single quotes'
     string_02 = "my string with double quotes"
 
+    # NoneType value
+    assigned_variable = None
+
     pass
